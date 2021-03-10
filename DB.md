@@ -3,7 +3,7 @@
 |:---------------:|:---------:|:-------------------------:|
 | id              | integer   | not null                  |
 | title           | string    | not null, indexed, unique |
-| color           | string    | not null.   |
+| color           | string    | not null   |
 
 # Tasks
 | column name | data type |      details      |

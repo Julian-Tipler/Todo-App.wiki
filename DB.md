@@ -8,6 +8,6 @@
 | column name | data type |      details      |
 |:-----------:|:---------:|:-----------------:|
 | id          | integer   | not null          |
-| Title       | string    | not null.         |
-| Description | string    | not null   |
+| Title       | string    | not null          |
+| Description | string    | not null          |
 | Status      | boolean   | not null          |
